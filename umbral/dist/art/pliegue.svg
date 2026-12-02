@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Cinta verde oliva plegada sobre un fondo cálido">
+  <defs>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#34462b"/><stop offset=".48" stop-color="#879365"/><stop offset="1" stop-color="#b4b58a"/></linearGradient>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#797957"/><stop offset="1" stop-color="#263e29"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <path fill="#cfc4ad" d="M0 0h800v1000H0z"/>
+  <path fill="#e7dfc9" d="M0 0h800v1000H0z" opacity=".45"/>
+  <ellipse cx="425" cy="819" rx="221" ry="27" fill="#4c503a" opacity=".13"/>
+  <path d="M594 151C416 84 169 201 203 386c26 147 288 139 297 279 7 98-98 152-207 106l-60 94c192 83 400-40 377-219-20-152-285-163-294-288-8-104 131-153 245-111z" fill="url(#ribbon)"/>
+  <path d="M203 386c15 83 105 116 186 152-88-82-131-157-72-256-89 54-124 83-114 104z" fill="url(#back)"/>
+  <path d="M500 665c6 84-73 136-168 119 112 56 192 30 242-38 45-62 25-123-4-155 16 44-15 62-70 74z" fill="#3e5031"/>
+  <path d="M594 151C416 84 169 201 203 386" fill="none" stroke="#bdc19a" stroke-width="3" opacity=".6"/>
+  <path fill="#fff" opacity=".065" filter="url(#grain)" d="M0 0h800v1000H0z"/>
+</svg>

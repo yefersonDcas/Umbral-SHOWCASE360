@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Dos figuras geométricas entrelazadas en oliva y terracota">
+  <defs>
+    <linearGradient id="orange" x1="0" x2="1" y2="1"><stop stop-color="#c9714f"/><stop offset="1" stop-color="#ad5039"/></linearGradient>
+    <linearGradient id="olive" x1="0" x2="1" y2=".5"><stop stop-color="#717955"/><stop offset="1" stop-color="#3e503c"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <path fill="#e8dfcb" d="M0 0h800v1000H0z"/>
+  <path fill="#d6cbb4" d="M82 104h636v792H82z"/>
+  <path fill="#e9dfc8" d="M100 122h600v756H100z"/>
+  <path fill="url(#olive)" d="M183 668V359c0-96 78-174 174-174h69v483a122 122 0 0 1-243 0z"/>
+  <path fill="url(#orange)" d="M617 332v309c0 96-78 174-174 174h-69V332a122 122 0 0 1 243 0z"/>
+  <path fill="#864d34" d="M374 332v336h52V216c-31 19-52 62-52 116z" opacity=".75"/>
+  <path fill="#f1e8d2" d="M425 402h70v274h-70z"/>
+  <path fill="#fff" opacity=".065" filter="url(#grain)" d="M0 0h800v1000H0z"/>
+</svg>

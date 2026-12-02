@@ -1,0 +1,8 @@
+{
+  "name": "umbral-museo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Museo digital inmersivo en Three.js",
+  "scripts": { "dev": "node server.mjs", "local": "node local-demo.mjs start", "stop": "node local-demo.mjs stop", "check": "node --check server.mjs && node --check local-demo.mjs && node --check dist/app.js && node --check dist/app-copy.js && node --check dist/i18n.js && node --check dist/scene.js" }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Arcos concéntricos en tonos terracota y arena">
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><clipPath id="frame"><path d="M0 0h800v1000H0z"/></clipPath></defs>
+  <path fill="#b45d40" d="M0 0h800v1000H0z"/>
+  <g clip-path="url(#frame)">
+    <path d="M-129 1000V443a462 462 0 0 1 924 0v557" fill="none" stroke="#d89d72" stroke-width="61"/>
+    <path d="M-9 1000V443a342 342 0 0 1 684 0v557" fill="none" stroke="#e6c5a2" stroke-width="61"/>
+    <path d="M111 1000V443a222 222 0 0 1 444 0v557" fill="none" stroke="#f0dfc2" stroke-width="61"/>
+    <path d="M231 1000V443a102 102 0 0 1 204 0v557" fill="none" stroke="#704737" stroke-width="61"/>
+    <path fill="#ce7953" d="M303 444h60v556h-60z"/>
+  </g>
+  <path fill="#fff" opacity=".08" filter="url(#grain)" d="M0 0h800v1000H0z"/>
+</svg>

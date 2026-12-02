@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Planos abstractos azules y marfil">
+  <defs>
+    <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#1b3443"/><stop offset="1" stop-color="#0c202c"/></linearGradient>
+    <linearGradient id="ivory" x2="1" y2=".5"><stop stop-color="#e9ddbf"/><stop offset="1" stop-color="#faf1dc"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <path fill="#d8d0be" d="M0 0h800v1000H0z"/>
+  <path fill="url(#blue)" d="M87 114h488v738H87z"/>
+  <path fill="#aeb6ad" d="M575 114l139 118v628l-139-8z"/>
+  <path fill="#76898b" d="M87 852l488-1 139 9-356 87z"/>
+  <path fill="url(#ivory)" d="M214 705V392c0-137 194-211 287-104l-78 46c-79-52-130 11-130 75v296z"/>
+  <path fill="#d4c7a8" d="M293 705h130V334c-79-52-130 11-130 75z"/>
+  <path fill="#f0e7d3" d="M293 705h256l-126 90H214z"/>
+  <path stroke="#cfb78d" stroke-width="2" d="M575 114v738"/>
+  <path fill="#fff" opacity=".06" filter="url(#grain)" d="M0 0h800v1000H0z"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Composición abstracta con un disco terracota y una órbita oscura">
+  <defs>
+    <radialGradient id="disk" cx="35%" cy="25%" r="85%"><stop stop-color="#db6c46"/><stop offset="1" stop-color="#a9432c"/></radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <path fill="#e8dfce" d="M0 0h800v1000H0z"/>
+  <path fill="#eee7d9" d="M0 0h800v646L0 819z"/>
+  <circle cx="432" cy="427" r="254" fill="url(#disk)"/>
+  <ellipse cx="366" cy="487" rx="156" ry="347" transform="rotate(-31 366 487)" fill="none" stroke="#272b27" stroke-width="53"/>
+  <path d="M189 775l415 0" stroke="#35352e" stroke-width="2"/>
+  <circle cx="636" cy="736" r="17" fill="#ad4b32"/>
+  <path fill="#fff" opacity=".065" filter="url(#grain)" d="M0 0h800v1000H0z"/>
+</svg>

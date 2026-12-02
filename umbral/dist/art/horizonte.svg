@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Paisaje abstracto de campos horizontales de color">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y2="1"><stop stop-color="#e1d6bd"/><stop offset="1" stop-color="#f5e5c3"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".6 .06" numOctaves="4" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h800v1000H0z"/>
+  <circle cx="563" cy="278" r="69" fill="#cd6b44" opacity=".9"/>
+  <path fill="#b8ad83" d="M0 458c147-29 232 19 387-1 150-19 235-34 413-3v546H0z"/>
+  <path fill="#7d8460" d="M0 524c205 14 352-22 488-9 133 13 240 3 312-3v488H0z"/>
+  <path fill="#344f45" d="M0 613c111-12 207 9 314 1 187-15 293-14 486-2v388H0z"/>
+  <path fill="#455c4c" d="M0 688c187-6 377 24 532 3 92-12 164-9 268 5v304H0z"/>
+  <path fill="#ca9870" d="M0 794c153-20 280-2 412-5 179-3 270-27 388-12v223H0z"/>
+  <path fill="#9b6447" d="M0 857c231-15 411 11 800-8v151H0z"/>
+  <path fill="#3d4435" d="M0 955c260 12 508-32 800-6v51H0z"/>
+  <path fill="#fff" opacity=".095" filter="url(#grain)" d="M0 0h800v1000H0z"/>
+</svg>
