@@ -1,6 +1,0 @@
-node_modules/
-.idea/
-.openai/local/
-*.tgz
-*.tar.gz
-qa/
